@@ -1,0 +1,11 @@
+## Copy to android/key.properties and fill with your values.
+##
+## Path is relative to android/app/build.gradle.kts execution directory.
+## Recommended (per keystore/README.md):
+## storeFile=../keystore/upload-keystore.jks
+
+storeFile=../keystore/upload-keystore.jks
+storePassword=CHANGE_ME
+keyAlias=upload
+keyPassword=CHANGE_ME
+

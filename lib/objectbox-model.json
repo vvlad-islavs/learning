@@ -1,0 +1,125 @@
+{
+  "_note1": "KEEP THIS FILE! Check it into a version control system (VCS) like git.",
+  "_note2": "ObjectBox manages crucial IDs for your object model. See docs for details.",
+  "_note3": "If you have VCS merge conflicts, you must resolve them according to ObjectBox docs.",
+  "entities": [
+    {
+      "id": "1:5741057666876368709",
+      "lastPropertyId": "6:6216924926587126014",
+      "name": "LearningTaskDto",
+      "properties": [
+        {
+          "id": "1:222484101178416717",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:5967032245924088105",
+          "name": "subjectId",
+          "type": 6
+        },
+        {
+          "id": "3:9156736478591400421",
+          "name": "topicId",
+          "type": 6
+        },
+        {
+          "id": "4:2822225189178552326",
+          "name": "question",
+          "type": 9
+        },
+        {
+          "id": "5:4582137945047567601",
+          "name": "answer",
+          "type": 9
+        },
+        {
+          "id": "6:6216924926587126014",
+          "name": "solution",
+          "type": 9
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "2:2243637904384221103",
+      "lastPropertyId": "4:2500514555243862567",
+      "name": "SubjectDto",
+      "properties": [
+        {
+          "id": "1:2150141667556655616",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:1515926387762879970",
+          "name": "typeIndex",
+          "type": 6
+        },
+        {
+          "id": "3:2924065525895032260",
+          "name": "title",
+          "type": 9
+        },
+        {
+          "id": "4:2500514555243862567",
+          "name": "description",
+          "type": 9
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "3:7649030662659295446",
+      "lastPropertyId": "6:3747101280029852524",
+      "name": "TopicDto",
+      "properties": [
+        {
+          "id": "1:7422410735217633343",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:2467481019029581508",
+          "name": "subjectId",
+          "type": 6
+        },
+        {
+          "id": "3:3969536832923851731",
+          "name": "title",
+          "type": 9
+        },
+        {
+          "id": "4:190149824412270583",
+          "name": "preview",
+          "type": 9
+        },
+        {
+          "id": "5:842363041144335277",
+          "name": "content",
+          "type": 9
+        },
+        {
+          "id": "6:3747101280029852524",
+          "name": "sources",
+          "type": 9
+        }
+      ],
+      "relations": []
+    }
+  ],
+  "lastEntityId": "3:7649030662659295446",
+  "lastIndexId": "0:0",
+  "lastRelationId": "0:0",
+  "lastSequenceId": "0:0",
+  "modelVersion": 5,
+  "modelVersionParserMinimum": 5,
+  "retiredEntityUids": [],
+  "retiredIndexUids": [],
+  "retiredPropertyUids": [],
+  "retiredRelationUids": [],
+  "version": 1
+}
